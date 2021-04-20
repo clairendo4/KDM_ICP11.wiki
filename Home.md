@@ -49,6 +49,14 @@ Hyperparameters Activation Function: Relu (Recti linear Unit) reduce our input f
 ![](https://github.com/clairendo4/KDM_ICP11/blob/main/SCREENSHOTS/8.png)
 ![](https://github.com/clairendo4/KDM_ICP11/blob/main/SCREENSHOTS/9.png)
 ![](https://github.com/clairendo4/KDM_ICP11/blob/main/SCREENSHOTS/10.png)
+
+***
+
+**ACCURACY**
+
+***
+
+with the dataset used, we had an accuracy of approximately 88%
 ![](https://github.com/clairendo4/KDM_ICP11/blob/main/SCREENSHOTS/11.png)
 
 **CHALLENGES FACED**
