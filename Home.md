@@ -28,6 +28,7 @@ num_filters,batch size, epoch etc
 
 When deciding on my dataset, i was focused on looking for one with a good number of images and i found this dataset named fashion_mnist from https://www.tensorflow.org/api_docs/python/tf/keras/datasets/fashion_mnist
 This is a dataset of 60,000 28x28 grayscale images of 10 fashion categories, along with a test set of 10,000 images. This dataset can be used as a drop-in replacement for MNIST. The class labels are:(TABLE)
+![](https://github.com/clairendo4/KDM_ICP11/blob/main/SCREENSHOTS/TABLE.png)
 
 ***
 
@@ -55,8 +56,10 @@ Hyperparameters Activation Function: Relu (Recti linear Unit) reduce our input f
 **ACCURACY**
 
 ***
+ANY OTHER OBSERVATIONS MADE
+I observed that the difference in the images after applying the autoencoder with my dataset was more that with the dataset used in class, Also my code ran faster than with the initial dataset used in class
 
-with the dataset used, we had an accuracy of approximately 88%
+with the dataset used, we had an accuracy of approximately 88% and we see our final output array
 ![](https://github.com/clairendo4/KDM_ICP11/blob/main/SCREENSHOTS/11.png)
 
 **CHALLENGES FACED**
